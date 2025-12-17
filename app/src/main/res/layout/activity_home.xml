@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@color/red"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selamat Datang!"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Anggota PMR"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Floating Action Button & Task List -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Toggle Buttons -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/btnMyTasks"
+                    android:layout_width="100dp"
+                    android:layout_height="33dp"
+                    android:background="@drawable/tab_button_selector"
+                    android:textOff="List Sakit"
+                    android:textOn="List Sakit"
+                    android:textSize="14sp" />
+
+                <ToggleButton
+                    android:id="@+id/btnInProgress"
+                    android:layout_width="110dp"
+                    android:layout_height="33dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/tab_button_selector"
+                    android:textOff="Tindakan"
+                    android:textOn="Tindakan"
+                    android:textSize="14sp" />
+
+                <ToggleButton
+                    android:id="@+id/btnComplete"
+                    android:layout_width="100dp"
+                    android:layout_height="33dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/tab_button_selector"
+                    android:textOff="Selesai"
+                    android:textOn="Selesai"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <!-- Task Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Today Tasks"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- RecyclerView for Tasks -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewTask"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Floating Action Button -->
+        <ImageButton
+            android:id="@+id/btnAddTask"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/add"
+            android:background="@null"
+            android:scaleType="centerInside"
+            android:elevation="4dp"
+            android:layout_gravity="end|bottom"
+            android:layout_margin="16dp"/>
+    </FrameLayout>
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:itemIconTint="@color/black"
+        app:menu="@menu/bottom_navigation_menu" />
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Shadow Lebih Besar -->
+    <item
+        android:top="12dp"
+        android:bottom="25dp"
+        android:left="12dp"
+        android:right="12dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#99000000"/> <!-- Hitam dengan transparansi -->
+            <corners android:radius="50dp"/> <!-- Lebih besar agar menyebar -->
+        </shape>
+    </item>
+
+    <!-- Tombol Utama -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/red"/>
+            <stroke android:width="2dp" android:color="@color/black"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+
+</layer-list>

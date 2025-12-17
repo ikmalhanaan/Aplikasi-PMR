@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">XIRPLB_12_IkmalHanaanZikri_PMR</string>
+    <string-array name="status_array">
+        <item>My Task</item>
+        <item>In-Progress</item>
+        <item>Complete</item>
+    </string-array>
+    <string-array name="status_options">
+        <item>Pilih Status</item>
+        <item>Kembali ke Kelas</item>
+        <item>Dipulangkan</item>
+        <item>Rumah Sakit</item>
+    </string-array>
+</resources>

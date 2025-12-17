@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Saat tombol dipilih (checked) -->
+    <item android:drawable="@drawable/tab_button_selected" android:state_checked="true"/>
+
+    <!-- Saat tombol ditekan -->
+    <item android:drawable="@drawable/tab_button_selected" android:state_pressed="true"/>
+
+    <!-- Saat tombol tidak dipilih -->
+    <item android:drawable="@drawable/tab_button_unselected"/>
+
+</selector>
